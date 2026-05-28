@@ -1,6 +1,19 @@
 import json
 import os
+import re
 import unicodedata
+
+def generar_id_slug(nombre_en, id_original):
+    # Convertir a minúsculas
+    slug = nombre_en.lower()
+    # Reemplazar caracteres no alfanuméricos por espacios
+    slug = re.sub(r'[^a-z0-9\s]', ' ', slug)
+    # Reemplazar múltiples espacios por un guion bajo
+    slug = re.sub(r'\s+', '_', slug.strip())
+    # Si queda vacío, usar fallback
+    if not slug:
+        slug = f"exercise_{id_original}"
+    return f"ex_{slug}"
 
 # Rutas de los archivos
 INPUT_FILE = r"d:\Proyectos\Gym 2025\exercises-dataset\data\exercises_translated.json"
@@ -106,6 +119,7 @@ def main():
     print(f"Dataset cargado correctamente. Procesando {total} ejercicios...")
     
     ejercicios_enriquecidos = []
+    ids_ocupados = set()
     
     for i, ex in enumerate(exercises):
         # 1. Resolver el nombre en español (name_es) y original (name)
@@ -137,9 +151,15 @@ def main():
         else:
             imagen_url_completa = ""
             
+        # Generar el ID semántico basado en el estándar oficial de GymSaaS: ex_[slug]
+        id_slug = generar_id_slug(nombre_en, ex.get("id", ""))
+        if id_slug in ids_ocupados:
+            id_slug = f"{id_slug}_{ex.get('id', '')}"
+        ids_ocupados.add(id_slug)
+
         # 5. Estructurar el objeto de salida enriquecido compatible con gym_core extendido
         ejercicio_formateado = {
-            "id": ex.get("id", ""),
+            "id": id_slug,
             "nombre": nombre_es,
             "nombreEn": nombre_en,
             "grupoMuscular": grupo_muscular_idx,
