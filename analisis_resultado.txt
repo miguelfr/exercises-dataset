@@ -1,0 +1,227 @@
+﻿­ƒôé Cargando: D:\Proyectos\Gym 2025\exercises-dataset\data\ejercicios_enriquecidos.json
+Ô£à Cargados 1324 ejercicios
+
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  1. DISTRIBUCI├ôN POR GRUPO MUSCULAR (campo grupoMuscular)
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  IDX   ENUM / NOMBRE                    CANTIDAD   % TOTAL
+  ---- ------------------------------ ----------  --------
+  0     pectorales                            158     11.9%
+  1     dorsales                               83      6.3%
+  2     biceps                                226     17.1%
+  3     triceps                               144     10.9%
+  4     hombros                               155     11.7%
+  5     piernas (cu├ídriceps)                   80      6.0%
+  6     abdominales                           178     13.4%
+  7     gluteos                               155     11.7%
+  8     antebrazos                             38      2.9%
+  9     trapecio                               15      1.1%
+  10    pantorrillas                           60      4.5%
+  11    lumbares                                0      0.0% ÔÜá´©Å  NINGUNO
+  12    isquiotibiales                         32      2.4%
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  2. M├ÜSCULO OBJETIVO DETALLADO (musculoObjetivoDetalleEs) ÔÇö TOP 40
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  VALOR (EN ESPA├æOL)                               CANT.
+  --------------------------------------------- --------
+  abdominales                                        169
+  pectorales                                         158
+  b├¡ceps                                             151
+  gl├║teos                                            144
+  deltoides                                          143
+  tr├¡ceps                                            141
+  parte superior de la espalda                        88
+  dorsales                                            81
+  terneros                                            59
+  cu├ídriceps                                          44
+  antebrazos                                          37
+  sistema cardiovascular                              29
+  isquiotibiales                                      28
+  columna vertebral                                   19
+  trampas                                             15
+  aductores                                            6
+  serrato anterior                                     5
+  secuestradores                                       5
+  elevador de la esc├ípula                              2
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  3. M├ÜSCULOS SECUNDARIOS (musculosSecundariosEs) ÔÇö TODOS LOS VALORES ├ÜNICOS
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  VALOR                                          APARICIONES
+  --------------------------------------------- ------------
+  shoulders                                              400
+  hamstrings                                             289
+  forearms                                               277
+  triceps                                                268
+  biceps                                                 194
+  quadriceps                                             161
+  calves                                                 147
+  glutes                                                 136
+  core                                                    94
+  chest                                                   91
+  hip flexors                                             77
+  obliques                                                72
+  lower back                                              71
+  rhomboids                                               54
+  trapezius                                               47
+  upper back                                              37
+  traps                                                   33
+  deltoids                                                28
+  rear deltoids                                           20
+  brachialis                                              14
+  back                                                    11
+  ankles                                                  11
+  feet                                                     8
+  rotator cuff                                             6
+  latissimus dorsi                                         5
+  ankle stabilizers                                        4
+  soleus                                                   4
+  wrists                                                   3
+  upper chest                                              3
+  wrist flexors                                            2
+  wrist extensors                                          2
+  abdominals                                               2
+  sternocleidomastoid                                      2
+  hands                                                    2
+  groin                                                    1
+  grip muscles                                             1
+  lower abs                                                1
+  lats                                                     1
+  inner thighs                                             1
+  shins                                                    1
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  4. DISTRIBUCI├ôN POR TIPO DE EJERCICIO (campo tipo)
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  IDX   TIPO                             CANTIDAD   % TOTAL
+  ---- ------------------------------ ----------  --------
+  0     peso / fuerza                         235     17.7%
+  1     cardio                                 29      2.2%
+  2     resistencia                             0      0.0% ÔÜá´©Å  NINGUNO
+  3     estiramiento                            0      0.0% ÔÜá´©Å  NINGUNO
+  4     calistenia / peso corporal           1060     80.1%
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  5. PARTES DEL CUERPO (parteCuerpoEs) ÔÇö TODOS LOS VALORES
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  VALOR                                            CANT.
+  --------------------------------------------- --------
+  brazos superiores                                  292
+  piernas superiores                                 227
+  atr├ís                                              203
+  cintura                                            169
+  pecho                                              163
+  espalda                                            143
+  piernas inferiores                                  59
+  antebrazos                                          37
+  cardio                                              29
+  cuello                                               2
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  6. EQUIPAMIENTO (equipamientoNombreEs) ÔÇö TODOS LOS VALORES
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  VALOR                                            CANT.
+  --------------------------------------------- --------
+  peso corporal                                      325
+  pesa                                               294
+  cable                                              157
+  barra con pesas                                    154
+  m├íquina de apalancamiento                           81
+  banda                                               54
+  maquina smith                                       48
+  pesa rusa                                           41
+  ponderado                                           36
+  pelota de estabilidad                               28
+  barra de pesas                                      23
+  asistido                                            15
+  m├íquina de trineo                                   15
+  bal├│n medicinal                                     13
+  soga                                                10
+  rodillo                                              8
+  banda de resistencia                                 7
+  pelota bosu                                          3
+  barra ol├¡mpica                                       2
+  rodillo de rueda                                     2
+  erg├│metro de la parte superior del cuerpo            1
+  maquina de esquiar                                   1
+  martillo                                             1
+  bicicleta estacionaria                               1
+  neum├ítico                                            1
+  barra trampa                                         1
+  m├íquina el├¡ptica                                     1
+  m├íquina de paso a paso                               1
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  7. EJERCICIOS CON grupoMuscular == 11 (lumbares)
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  ÔÜá´©Å  NING├ÜN ejercicio tiene grupoMuscular = 11 (lumbares)
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  7b. EJERCICIOS CON 'lumbar/lower back' EN musculoObjetivoDetalleEs
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  Total: 0
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  7c. EJERCICIOS CON 'lumbar/lower back' EN musculosSecundariosEs
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  Total: 71
+  [ex_3_4_sit_up] 3/4 Abdominales
+     grupoMuscular: 6 | secundarios relevantes: ['lower back']
+  [ex_arms_overhead_full_sit_up_male] Abdominales Completos Con Brazos Por Encima De La Cabeza (Masculino)
+     grupoMuscular: 6 | secundarios relevantes: ['lower back']
+  [ex_assisted_hanging_knee_raise_with_throw_down] Elevaci├│n Asistida De Rodillas Colgantes Con Lanzamiento Hacia Abajo.
+     grupoMuscular: 6 | secundarios relevantes: ['lower back']
+  [ex_assisted_motion_russian_twist] Movimiento Asistido Giro Ruso
+     grupoMuscular: 6 | secundarios relevantes: ['lower back']
+  [ex_assisted_prone_hamstring] Tend├│n De La Corva En Dec├║bito Prono Asistido
+     grupoMuscular: 12 | secundarios relevantes: ['lower back']
+  [ex_band_assisted_wheel_rollerout] Despliegue De Ruedas Asistido Por Banda
+     grupoMuscular: 6 | secundarios relevantes: ['lower back']
+  [ex_band_bent_over_hip_extension] Extensi├│n De Cadera Inclinada Con Banda
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_band_pull_through] Banda Para Pasar
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_band_stiff_leg_deadlift] Peso Muerto Con Pierna R├¡gida Con Banda
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_band_straight_back_stiff_leg_deadlift] Peso Muerto Con Banda Y Espalda Recta Y Piernas R├¡gidas
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_barbell_deadlift] Peso Muerto Con Barra
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_barbell_glute_bridge] Puente De Gl├║teos Con Barra
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_barbell_good_morning] Buenos Dias Con Barra
+     grupoMuscular: 12 | secundarios relevantes: ['lower back']
+  [ex_barbell_one_arm_side_deadlift] Peso Muerto Lateral Con Barra A Un Brazo
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_barbell_rack_pull] Tir├│n Del Estante De La Barra
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_barbell_rollerout] Rodillo Con Barra
+     grupoMuscular: 6 | secundarios relevantes: ['lower back']
+  [ex_barbell_romanian_deadlift] Peso Muerto Rumano Con Barra
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_barbell_seated_good_morning] Barra Sentada Buenos D├¡as
+     grupoMuscular: 7 | secundarios relevantes: ['lower back']
+  [ex_barbell_seated_twist] Giro Sentado Con Barra
+     grupoMuscular: 6 | secundarios relevantes: ['lower back']
+  [ex_barbell_side_bent_v_2] Lado De La Barra Doblado V.2
+     grupoMuscular: 6 | secundarios relevantes: ['lower back']
+  ... y 51 m├ís
+
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  RESUMEN FINAL
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  Total ejercicios en dataset:          1324
+  Grupos musculares ├║nicos (por ├¡ndice): 12
+  Valores ├║nicos en musculoObjetivo:    19
+  Valores ├║nicos en musculoSecundario:  40
+  Tipos de ejercicio ├║nicos:            3
+  Partes del cuerpo ├║nicas:             10
+  Tipos de equipamiento ├║nicos:         28
+  Lumbares (grupoMuscular=11):          0
+  Lumbares en objetivo:                 0
+  Lumbares en secundarios:              71
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+

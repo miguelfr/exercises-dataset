@@ -1,0 +1,132 @@
+INFORME DE RELEVAMIENTO DE EJERCICIOS DE CALISTENIA
+==================================================
+
+Total Ejercicios en Calistenia (tipo=4): 1060
+-> Propuestos para ESTIRAMIENTO: 102 (9.6%)
+-> Propuestos para RESISTENCIA:  58 (5.5%)
+-> Permanecen en Calistenia Pura: 900 (84.9%)
+
+--- EJEMPLOS DETALLADOS DE PROPUESTAS DE ESTIRAMIENTO ---
+
+1. ID: ex_all_fours_squad_stretch | Nombre: Estiramiento Del Equipo A Cuatro Patas
+   Nombre EN: all fours squad stretch
+   Equipamiento: peso corporal
+   Músculo Objetivo: cuádriceps
+   Descripción: Comience a cuatro patas con las manos directamente debajo de los hombros y las rodillas directamente debajo de las caderas. Extienda una pierna hacia atrás, manteniendo la rodilla doblada y el pie flexionado. Baja lentamente las caderas hacia el suel...
+
+2. ID: ex_assisted_lying_calves_stretch | Nombre: Estiramiento De Pantorrillas En Tumbado Asistido
+   Nombre EN: assisted lying calves stretch
+   Equipamiento: asistido
+   Músculo Objetivo: terneros
+   Descripción: Acuéstese boca arriba con las piernas extendidas. Doble una rodilla y coloque el pie apoyado en el suelo. Con las manos o una toalla, jale suavemente los dedos de los pies hacia el cuerpo y sienta un estiramiento en la pantorrilla. Mantenga el estira...
+
+3. ID: ex_assisted_lying_glutes_stretch | Nombre: Estiramiento De Glúteos Asistido En Tumbado.
+   Nombre EN: assisted lying glutes stretch
+   Equipamiento: asistido
+   Músculo Objetivo: glúteos
+   Descripción: Acuéstese boca arriba con las piernas extendidas. Doble la rodilla derecha y coloque el tobillo derecho sobre el muslo izquierdo, justo encima de la rodilla. Sujete su muslo izquierdo con ambas manos y jálelo suavemente hacia su pecho. Mantenga el es...
+
+4. ID: ex_assisted_lying_gluteus_and_piriformis_stretch | Nombre: Estiramiento Asistido De Glúteos Y Piriformes En Decúbito Supino
+   Nombre EN: assisted lying gluteus and piriformis stretch
+   Equipamiento: asistido
+   Músculo Objetivo: glúteos
+   Descripción: Acuéstese boca arriba con las piernas extendidas. Doble la rodilla derecha y coloque el tobillo derecho sobre el muslo izquierdo, justo encima de la rodilla. Sujete su muslo izquierdo con ambas manos y jálelo suavemente hacia su pecho. Mantenga el es...
+
+5. ID: ex_assisted_prone_lying_quads_stretch | Nombre: Estiramiento De Cuádriceps En Decúbito Prono Asistido
+   Nombre EN: assisted prone lying quads stretch
+   Equipamiento: asistido
+   Músculo Objetivo: cuádriceps
+   Descripción: Acuéstate boca abajo en el suelo con las piernas extendidas. Doble la rodilla izquierda y estire la mano izquierda hacia atrás para agarrar el pie o el tobillo izquierdo. Tire suavemente del pie izquierdo hacia los glúteos y sienta un estiramiento en...
+
+6. ID: ex_assisted_prone_rectus_femoris_stretch | Nombre: Estiramiento Asistido Del Recto Femoral En Decúbito Prono
+   Nombre EN: assisted prone rectus femoris stretch
+   Equipamiento: asistido
+   Músculo Objetivo: abdominales
+   Descripción: Acuéstate boca abajo en el suelo con las piernas estiradas. Doble la rodilla derecha y estire la mano derecha hacia atrás para agarrar el pie o el tobillo derecho. Tire suavemente del pie o del tobillo derecho hacia los glúteos y sienta un estiramien...
+
+7. ID: ex_assisted_seated_pectoralis_major_stretch_with_stability_ball | Nombre: Estiramiento Asistido Del Pectoral Mayor Sentado Con Balón De Estabilidad
+   Nombre EN: assisted seated pectoralis major stretch with stability ball
+   Equipamiento: asistido
+   Músculo Objetivo: pectorales
+   Descripción: Siéntate sobre una pelota de estabilidad con los pies apoyados en el suelo y la espalda recta. Sostenga una pelota de estabilidad con ambas manos y extienda los brazos hacia adelante. Baje lentamente la pelota de estabilidad hacia su pecho, sintiendo...
+
+8. ID: ex_assisted_side_lying_adductor_stretch | Nombre: Estiramiento De Aductores En Decúbito Lateral Asistido
+   Nombre EN: assisted side lying adductor stretch
+   Equipamiento: asistido
+   Músculo Objetivo: aductores
+   Descripción: Acuéstese de lado con las piernas estiradas y apiladas una encima de la otra. Doble ligeramente la pierna de abajo para mayor estabilidad. Coloque el pie superior sobre una superficie estable, como un banco o un escalón. Manteniendo la pierna superio...
+
+9. ID: ex_back_pec_stretch | Nombre: Estiramiento De Pectorales De Espalda
+   Nombre EN: back pec stretch
+   Equipamiento: peso corporal
+   Músculo Objetivo: dorsales
+   Descripción: Párese erguido con los pies separados a la altura de los hombros. Extiende los brazos hacia delante, paralelos al suelo. Cruza los brazos frente a tu cuerpo, con el brazo derecho sobre el brazo izquierdo. Entrelaza los dedos y gira las palmas lejos d...
+
+10. ID: ex_band_pull_through | Nombre: Banda Para Pasar
+   Nombre EN: band pull through
+   Equipamiento: banda
+   Músculo Objetivo: glúteos
+   Descripción: Conecte una banda de resistencia a un punto de anclaje resistente al nivel del suelo. Párese de espaldas al punto de anclaje con los pies separados a la altura de los hombros. Da un paso adelante para crear tensión en la banda, manteniendo las rodill...
+
+
+--- EJEMPLOS DETALLADOS DE PROPUESTAS DE RESISTENCIA ---
+
+1. ID: ex_band_alternating_biceps_curl | Nombre: Curl De Bíceps Alterno Con Banda
+   Nombre EN: band alternating biceps curl
+   Equipamiento: banda
+   Músculo Objetivo: bíceps
+   Descripción: Párese con los pies separados a la altura de los hombros y sostenga la banda con un agarre desde abajo, con las palmas hacia arriba. Mantenga los codos cerca de los costados y doble lentamente un brazo hacia el hombro, apretando los bíceps en la part...
+
+2. ID: ex_band_alternating_v_up | Nombre: Banda Alterna V-Up
+   Nombre EN: band alternating v-up
+   Equipamiento: banda
+   Músculo Objetivo: abdominales
+   Descripción: Acuéstese boca arriba con las piernas estiradas y los brazos extendidos sobre la cabeza, sosteniendo la banda. Contraiga sus abdominales y levante las piernas y la parte superior del cuerpo del suelo simultáneamente, llevando las manos hacia los dedo...
+
+3. ID: ex_band_assisted_pull_up | Nombre: Dominadas Asistidas Por Banda
+   Nombre EN: band assisted pull-up
+   Equipamiento: banda
+   Músculo Objetivo: dorsales
+   Descripción: Fije la banda a una barra de dominadas o a un punto de anclaje resistente. Súbete a la banda y agarra la barra con las palmas de las manos hacia afuera, ligeramente más separadas que el ancho de los hombros. Cuelga con los brazos completamente extend...
+
+4. ID: ex_band_assisted_wheel_rollerout | Nombre: Despliegue De Ruedas Asistido Por Banda
+   Nombre EN: band assisted wheel rollerout
+   Equipamiento: banda
+   Músculo Objetivo: abdominales
+   Descripción: Arrodíllate en el suelo y sujeta las asas de la banda con ambas manos, con las palmas hacia abajo. Coloque la banda en el suelo frente a usted y separe las manos a la altura de los hombros. Involucre su núcleo y gire lentamente la rueda hacia adelant...
+
+5. ID: ex_band_bench_press | Nombre: Press De Banca Con Banda
+   Nombre EN: band bench press
+   Equipamiento: banda
+   Músculo Objetivo: pectorales
+   Descripción: Acuéstese sobre un banco con los pies apoyados en el suelo y la espalda apoyada contra el banco. Sujete las asas de la banda con un agarre por encima de la cabeza, ligeramente más separadas que el ancho de los hombros. Extiende tus brazos completamen...
+
+6. ID: ex_band_bent_over_hip_extension | Nombre: Extensión De Cadera Inclinada Con Banda
+   Nombre EN: band bent-over hip extension
+   Equipamiento: banda
+   Músculo Objetivo: glúteos
+   Descripción: Fije la banda a un punto de anclaje resistente a la altura del tobillo. Párese de espaldas al punto de anclaje con los pies separados a la altura de los hombros. Da un paso atrás para crear tensión en la banda, manteniendo las rodillas ligeramente do...
+
+7. ID: ex_band_bicycle_crunch | Nombre: Crujido De Bicicleta De Banda
+   Nombre EN: band bicycle crunch
+   Equipamiento: banda
+   Músculo Objetivo: abdominales
+   Descripción: Acuéstese boca arriba con las manos detrás de la cabeza y las rodillas dobladas. Levante los pies del suelo y lleve la rodilla derecha hacia el pecho mientras gira simultáneamente el torso para llevar el codo izquierdo hacia la rodilla derecha. Estir...
+
+8. ID: ex_band_close_grip_pulldown | Nombre: Pulldown Con Agarre Cercano De Banda
+   Nombre EN: band close-grip pulldown
+   Equipamiento: banda
+   Músculo Objetivo: dorsales
+   Descripción: Fije la banda a un punto de anclaje alto, como una barra de dominadas o una viga resistente. Párese frente al punto de anclaje y agarre la banda con las manos separadas a la altura de los hombros. Da un paso atrás para crear tensión en la banda, mant...
+
+9. ID: ex_band_close_grip_push_up | Nombre: Flexión De Banda Con Agarre Cerrado
+   Nombre EN: band close-grip push-up
+   Equipamiento: banda
+   Músculo Objetivo: tríceps
+   Descripción: Coloque una banda alrededor de la parte superior de sus brazos, justo por encima de los codos. Asuma una posición de flexión con las manos directamente debajo de los hombros y el cuerpo en línea recta desde la cabeza hasta los talones. Doble los codo...
+
+10. ID: ex_band_concentration_curl | Nombre: Curl De Concentración De Banda
+   Nombre EN: band concentration curl
+   Equipamiento: banda
+   Músculo Objetivo: bíceps
+   Descripción: Siéntate en un banco o silla con las piernas separadas y los pies apoyados en el suelo. Sostenga un extremo de la banda en su mano y pise el otro extremo con el pie del mismo lado. Inclínese ligeramente hacia adelante y apoye el codo en la parte inte...
